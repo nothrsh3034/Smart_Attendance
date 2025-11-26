@@ -1,0 +1,14 @@
+1. REAL-TIME PROCESSING:
+   - OpenCV for video capture
+   - Haar Cascades for face detection
+   - Frame-by-frame processing
+
+2. DATABASE OPERATIONS:
+   - SQLite for lightweight storage
+   - Auto-timestamp for each entry
+   - Duplicate prevention logic
+
+3. WEB INTEGRATION:
+   - Flask for backend server
+   - MJPEG streaming for live video
+   - Responsive web design
